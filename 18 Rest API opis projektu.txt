@@ -1,0 +1,6 @@
+Aplikacja jest implementacją interfejsu webowego REST dotyczącego bazy danych przechowującej zdefiniowane przez użytkownika zadania (tasks). Użytkownik ma możliwość pozyskiwania oraz modyfikacji danych. Interfejs obsługuje wszystkie żądania HTTP z wyjątkiem żądania PATCH.
+
+Język aplikacji: Java 
+Narzędzie budujące: Gradle
+Biblioteki i frameworki: SpringBoot + Spring Web + Spring Data JPA (Hibernate + MySQL Connection Driver), Lombok, JUnit
+Baza danych: MySQL
